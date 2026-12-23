@@ -1,0 +1,7 @@
+{
+ "pablo": {"peau": "#e4bd98", "taille": 1, "coiffure": ["courte", "#4a2e20"], "haut": {"motif": "uni", "couleur": "#ff5a1f"}, "bas": {"couleur": "#2f4468"}, "chaussures": "#f2f0ee"},
+ "alcalde": {"peau": "#d7a07c", "taille": 1.1, "coiffure": ["chapeau", "#22242a", "#d8b060"], "haut": {"motif": "costume", "couleur": "#26304a", "couleur2": "#c8302a"}, "bas": {"couleur": "#26304a"}, "chaussures": "#17181c", "accessoires": [["barbe", "#d8d8dc"], ["collier", "#f2bc30"]]},
+ "panadera": {"peau": "#8f5c3a", "taille": 1, "coiffure": ["foulard", "#fbf8f0"], "haut": {"motif": "salopette", "couleur": "#f29ab8", "couleur2": "#fbf8f0"}, "jupe": {"longueur": 0.8, "couleur": "#fbf8f0"}, "chaussures": "#5a3a24"},
+ "abuela": {"peau": "#f0d0b0", "taille": 0.95, "coiffure": ["chignon", "#d8d8dc"], "haut": {"motif": "pois", "couleur": "#7a4a9a", "couleur2": "#f2e6f6"}, "jupe": {"longueur": 0.95, "couleur": "#7a4a9a"}, "chaussures": "#4a2e24", "accessoires": ["lunettes", ["echarpe", "#f2b830"]]},
+ "cartera": {"peau": "#c98f66", "taille": 1, "coiffure": ["casquette", "#22304e"], "haut": {"motif": "veste", "couleur": "#f4c41c", "couleur2": "#22304e"}, "bas": {"couleur": "#22304e"}, "chaussures": "#17181c", "accessoires": [["sac", "#22304e"]]}
+}

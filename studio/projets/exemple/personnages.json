@@ -1,0 +1,8 @@
+{
+ "mateo": {"peau": "#e4bd98", "taille": 0.92, "coiffure": ["raie", "#4a2e20"], "haut": {"motif": "rayures", "couleur": "#e0463a", "couleur2": "#fbf4e6", "bandes": 5}, "bas": {"couleur": "#2f4468"}, "chaussures": "#f2f0ee", "accessoires": [["sac", "#2a78c8"]]},
+ "lucia": {"peau": "#f0d0b0", "taille": 0.9, "coiffure": ["couettes", "#6a3a22", "#f4c838"], "haut": {"motif": "salopette", "couleur": "#f6d04a", "couleur2": "#3a6ab8"}, "bas": {"couleur": "#3a6ab8"}, "chaussures": "#d8402e"},
+ "hugo": {"peau": "#8f5c3a", "taille": 0.92, "coiffure": ["afro", "#17120f"], "haut": {"motif": "veste", "couleur": "#2f8a5a", "couleur2": "#f4f1e8"}, "bas": {"couleur": "#33405e"}, "chaussures": "#f0ede6"},
+ "marinero": {"peau": "#c98f66", "taille": 1.05, "coiffure": ["casquette", "#22304e"], "haut": {"motif": "rayures", "couleur": "#fbf8f0", "couleur2": "#22406a", "bandes": 6}, "bas": {"couleur": "#22304e"}, "accessoires": [["barbe", "#e8e6e0"]]},
+ "triana": {"peau": "#d7a07c", "coiffure": ["chignon", "#1f1512"], "haut": {"motif": "flamenca", "couleur": "#d8202c", "couleur2": "#fbf8f0"}, "manches": {"longueur": 0.5}, "jupe": {"longueur": 0.95}, "chaussures": "#1f1512", "accessoires": [["fleur_cheveux", "#f4c838"]]},
+ "abuela": {"peau": "#f0d0b0", "taille": 0.97, "coiffure": ["chignon", "#d8d8dc"], "haut": {"motif": "pois", "couleur": "#7a4a9a", "couleur2": "#f2e6f6"}, "jupe": {"longueur": 0.95}, "chaussures": "#4a2e24", "accessoires": ["lunettes", ["echarpe", "#f2b830"]]}
+}

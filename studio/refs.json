@@ -1,0 +1,12 @@
+{
+ "principale": "Ñapatú",
+ "refs": [
+  {"mot": "Ñapatú", "geste": "napatu", "son": "boing", "origine": "à nous", "sens": "jamais expliqué"},
+  {"mot": "Pimpumplás", "geste": "robot", "son": "pop_cloche", "origine": "à nous", "sens": "jamais expliqué"},
+  {"mot": "Tutururú", "geste": "trompete", "son": "pop", "origine": "à nous", "sens": "jamais expliqué"},
+  {"mot": "Alaplún", "geste": "ailes", "son": "souffle_court", "origine": "à nous", "sens": "jamais expliqué"},
+  {"mot": "Dale dale dale", "geste": "bote", "son": "", "origine": "encouragement très connu", "sens": "s'entraîner dur pendant que les autres s'amusent"},
+  {"mot": "¿Y si sí?", "geste": "bras_leves", "son": "pop_cloche", "origine": "mème de la Coupe du monde 2026 (Mexique)", "sens": "et si, pour une fois, ça marchait ?"},
+  {"mot": "Y la queso", "geste": "chulo", "son": "pop_doux", "origine": "mème d'Internet", "sens": "je suis comme ça, et tant pis si ça ne plaît pas"}
+ ]
+}

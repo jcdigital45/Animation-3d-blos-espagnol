@@ -1,0 +1,4 @@
+Musiques de fond de Jean-Claude (libres de droits), gardées telles quelles, sans aucune modification.
+  fond-1 : 3 min 18   fond-2 : 1 min
+Utilisation : python scripts/mixer.py projets/<nom> --musique fond-1   (ou fond-2)
+La musique est placée à 16 dB sous la voix et baisse encore quand la voix parle. Elle tourne en boucle si elle est plus courte que la vidéo.
